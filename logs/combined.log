@@ -1,0 +1,86 @@
+2026-02-20 16:19:28.430 info [Redis] Connected successfully
+2026-02-20 16:19:28.443 info [Server] Server is running on port 3000
+2026-02-20 16:19:39.419 info [Redis] Connected successfully
+2026-02-20 16:19:39.431 info [Server] Server is running on port 3000
+2026-02-20 16:19:50.123 info [Redis] Connected successfully
+2026-02-20 16:19:50.131 info [Server] Server is running on port 3000
+2026-02-20 16:20:11.158 info [Redis] Connected successfully
+2026-02-20 16:20:11.169 info [Server] Server is running on port 3000
+2026-02-20 16:20:35.797 info [Redis] Connected successfully
+2026-02-20 16:20:35.809 info [Server] Server is running on port 3000
+2026-02-20 16:21:00.196 info [Redis] Connected successfully
+2026-02-20 16:21:00.211 info [Server] Server is running on port 3000
+2026-02-20 16:21:13.479 info [Redis] Connected successfully
+2026-02-20 16:21:13.489 info [Server] Server is running on port 3000
+2026-02-20 16:22:06.745 info [Redis] Connected successfully
+2026-02-20 16:22:06.760 info [Server] Server is running on port 3000
+2026-02-20 16:22:26.141 info [Redis] Connected successfully
+2026-02-20 16:22:26.162 info [Server] Server is running on port 3000
+2026-02-20 16:23:03.757 info [Redis] Connected successfully
+2026-02-20 16:23:03.770 info [Server] Server is running on port 3000
+2026-02-20 16:23:16.476 info [TaskController.getTasks] Listing tasks — parsing query parameters {"endpoint":"GET /api/v1/tasks","query":{}}
+2026-02-20 16:23:16.477 debug [TaskController.getTasks] Fetching tasks from service {"endpoint":"GET /api/v1/tasks","page":1,"limit":10,"filters":{}}
+2026-02-20 16:23:16.479 info [TaskService] Tasks retrieved {"total":1,"page":1,"limit":10}
+2026-02-20 16:23:16.479 info [TaskController.getTasks] Tasks listed successfully {"endpoint":"GET /api/v1/tasks","total":1,"returned":1}
+2026-02-20 16:23:16.482 info [HTTP] [GET] /api/v1/tasks - Execution time: 9.34 ms | Status: 200
+2026-02-20 16:23:31.830 info [TaskController.createTask] Creating new task — payload validated {"endpoint":"POST /api/v1/tasks","title":"Learn Nest.js","hasDescription":true,"hasDueDate":false}
+2026-02-20 16:23:31.831 info [TaskService] Task created {"taskId":"1771584811830-t1qoo6cw"}
+2026-02-20 16:23:31.831 info [TaskController.createTask] Task created successfully {"endpoint":"POST /api/v1/tasks","taskId":"1771584811830-t1qoo6cw"}
+2026-02-20 16:23:31.831 info [HTTP] [POST] /api/v1/tasks - Execution time: 3.64 ms | Status: 201
+2026-02-20 16:23:35.658 info [TaskController.getTasks] Listing tasks — parsing query parameters {"endpoint":"GET /api/v1/tasks","query":{}}
+2026-02-20 16:23:35.659 debug [TaskController.getTasks] Fetching tasks from service {"endpoint":"GET /api/v1/tasks","page":1,"limit":10,"filters":{}}
+2026-02-20 16:23:35.666 info [TaskService] Tasks retrieved {"total":2,"page":1,"limit":10}
+2026-02-20 16:23:35.667 info [TaskController.getTasks] Tasks listed successfully {"endpoint":"GET /api/v1/tasks","total":2,"returned":2}
+2026-02-20 16:23:35.668 info [HTTP] [GET] /api/v1/tasks - Execution time: 10.28 ms | Status: 200
+2026-02-20 16:24:51.619 warn [ValidationMiddleware] Validation failed {"endpoint":"POST /api/v1/tasks","errors":["Title must not exceed 255 characters","Title must be at least 1 character long","Title must be a string"]}
+2026-02-20 16:24:51.619 error [ErrorHandler] Title must not exceed 255 characters; Title must be at least 1 character long; Title must be a string {"statusCode":400,"errorCode":"VALIDATION_ERROR","path":"/api/v1/tasks","method":"POST"}
+2026-02-20 16:24:51.620 info [HTTP] [POST] /api/v1/tasks - Execution time: 2.07 ms | Status: 400
+2026-02-20 16:25:04.239 info [TaskController.createTask] Creating new task — payload validated {"endpoint":"POST /api/v1/tasks","title":"1","hasDescription":true,"hasDueDate":false}
+2026-02-20 16:25:04.240 info [TaskService] Task created {"taskId":"1771584904239-1p43cmph"}
+2026-02-20 16:25:04.240 info [TaskController.createTask] Task created successfully {"endpoint":"POST /api/v1/tasks","taskId":"1771584904239-1p43cmph"}
+2026-02-20 16:25:04.241 info [HTTP] [POST] /api/v1/tasks - Execution time: 1.97 ms | Status: 201
+2026-02-20 16:25:15.278 info [TaskController.createTask] Creating new task — payload validated {"endpoint":"POST /api/v1/tasks","title":"Testt","hasDescription":true,"hasDueDate":false}
+2026-02-20 16:25:15.279 info [TaskService] Task created {"taskId":"1771584915278-pohbtxg4"}
+2026-02-20 16:25:15.279 info [TaskController.createTask] Task created successfully {"endpoint":"POST /api/v1/tasks","taskId":"1771584915278-pohbtxg4"}
+2026-02-20 16:25:15.280 info [HTTP] [POST] /api/v1/tasks - Execution time: 2.92 ms | Status: 201
+2026-02-20 16:25:21.467 info [TaskController.getTasks] Listing tasks — parsing query parameters {"endpoint":"GET /api/v1/tasks","query":{}}
+2026-02-20 16:25:21.467 debug [TaskController.getTasks] Fetching tasks from service {"endpoint":"GET /api/v1/tasks","page":1,"limit":10,"filters":{}}
+2026-02-20 16:25:21.471 info [TaskService] Tasks retrieved {"total":4,"page":1,"limit":10}
+2026-02-20 16:25:21.472 info [TaskController.getTasks] Tasks listed successfully {"endpoint":"GET /api/v1/tasks","total":4,"returned":4}
+2026-02-20 16:25:21.473 info [HTTP] [GET] /api/v1/tasks - Execution time: 6.06 ms | Status: 200
+2026-02-20 16:36:05.109 info [TaskController.updateTask] Updating task — payload validated {"endpoint":"PUT /api/v1/tasks/1771584904239-1p43cmph","taskId":"1771584904239-1p43cmph","fieldsUpdated":["title"]}
+2026-02-20 16:36:05.109 info [TaskService] Task updated {"taskId":"1771584904239-1p43cmph"}
+2026-02-20 16:36:05.110 info [TaskController.updateTask] Task updated successfully {"endpoint":"PUT /api/v1/tasks/1771584904239-1p43cmph","taskId":"1771584904239-1p43cmph"}
+2026-02-20 16:36:05.111 info [HTTP] [PUT] /api/v1/tasks/1771584904239-1p43cmph - Execution time: 2.31 ms | Status: 200
+2026-02-20 16:36:08.842 info [TaskController.getTasks] Listing tasks — parsing query parameters {"endpoint":"GET /api/v1/tasks","query":{}}
+2026-02-20 16:36:08.842 debug [TaskController.getTasks] Fetching tasks from service {"endpoint":"GET /api/v1/tasks","page":1,"limit":10,"filters":{}}
+2026-02-20 16:36:08.843 info [TaskService] Tasks retrieved {"total":4,"page":1,"limit":10}
+2026-02-20 16:36:08.844 info [TaskController.getTasks] Tasks listed successfully {"endpoint":"GET /api/v1/tasks","total":4,"returned":4}
+2026-02-20 16:36:08.844 info [HTTP] [GET] /api/v1/tasks - Execution time: 2.77 ms | Status: 200
+2026-02-20 16:38:37.239 info [Redis] Connected successfully
+2026-02-20 16:38:37.248 info [Server] Server is running on port 3000
+2026-02-20 16:40:59.428 info [Redis] Connected successfully
+2026-02-20 16:40:59.437 info [Server] Server is running on port 3000
+2026-02-20 16:41:23.778 info [Redis] Connected successfully
+2026-02-20 16:41:23.785 info [Server] Server is running on port 3000
+2026-02-20 16:42:43.580 info [Redis] Connected successfully
+2026-02-20 16:42:43.588 info [Server] Server is running on port 3000
+2026-02-20 16:43:54.725 info [Redis] Connected successfully
+2026-02-20 16:43:54.736 info [Server] Server is running on port 3000
+2026-02-20 16:44:05.672 info [Redis] Connected successfully
+2026-02-20 16:44:05.683 info [Server] Server is running on port 3000
+2026-02-20 16:44:25.080 info [Redis] Connected successfully
+2026-02-20 16:44:25.090 info [Server] Server is running on port 3000
+2026-02-20 16:44:40.673 info [Redis] Connected successfully
+2026-02-20 16:44:40.684 info [Server] Server is running on port 3000
+2026-02-20 16:45:09.782 info [TaskController.deleteAllTasks] Deleting all tasks {"endpoint":"DELETE /api/v1/tasks"}
+2026-02-20 16:45:09.785 info [TaskService] All tasks deleted {"deletedCount":4}
+2026-02-20 16:45:09.785 info [TaskController.deleteAllTasks] All tasks deleted successfully {"endpoint":"DELETE /api/v1/tasks","deletedCount":4}
+2026-02-20 16:45:09.789 info [HTTP] [DELETE] /api/v1/tasks - Execution time: 7.26 ms | Status: 200
+2026-02-20 16:45:15.747 info [TaskController.getTasks] Listing tasks — parsing query parameters {"endpoint":"GET /api/v1/tasks","query":{}}
+2026-02-20 16:45:15.747 debug [TaskController.getTasks] Fetching tasks from service {"endpoint":"GET /api/v1/tasks","page":1,"limit":10,"filters":{}}
+2026-02-20 16:45:15.748 info [TaskService] Tasks retrieved {"total":0,"page":1,"limit":10}
+2026-02-20 16:45:15.748 info [TaskController.getTasks] Tasks listed successfully {"endpoint":"GET /api/v1/tasks","total":0,"returned":0}
+2026-02-20 16:45:15.749 info [HTTP] [GET] /api/v1/tasks - Execution time: 4.59 ms | Status: 200
+2026-02-20 16:45:21.872 info [Redis] Connected successfully
+2026-02-20 16:45:21.878 info [Server] Server is running on port 3000

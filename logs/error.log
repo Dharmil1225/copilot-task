@@ -1,0 +1,1 @@
+2026-02-20 16:24:51.619 error [ErrorHandler] Title must not exceed 255 characters; Title must be at least 1 character long; Title must be a string {"statusCode":400,"errorCode":"VALIDATION_ERROR","path":"/api/v1/tasks","method":"POST"}
