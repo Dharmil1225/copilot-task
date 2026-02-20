@@ -1,0 +1,13 @@
+/dist
+/node_modules
+
+
+# Misc
+*.env
+package-lock.json
+realbricks-backend*
+/.history
+
+docker-compose.yml
+
+api_guideline.md 
